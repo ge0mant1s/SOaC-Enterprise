@@ -61,6 +61,14 @@ See [`sbom/README.md`](../sbom/README.md). Summary:
 Current harness status: `npm audit` reports **0 known vulnerabilities** on the
 remediated tree.
 
+#### Active npm overrides (`tools/soac-harness/package.json`)
+
+| Package | Forced version | Why | Compatibility note |
+|---|---|---|---|
+| `tar` | `8.0.5` | Every `7.x` release is affected by the 2026-12 node-tar advisory batch (e.g. GHSA-25mm-r35j-6hgm / CVE-2026-140252, GHSA-7c32-79xj-j3jp; first fixed in `8.0.0`–`8.0.2`). | Only consumer is `cmake-js` (via `@jazzer.js/fuzzer`), which declares `tar ^7` and uses the v7 stream API in its header downloader. That code runs only when Jazzer's native addon is built from source (`cmake-js build`), never on `npm ci` (no install script) or at fuzz time (prebuilt addon is loaded). Drop the override once `cmake-js` supports `tar` 8. |
+| `minimatch` | `11.0.10` | GHSA-cf2h-pxjq-68xw / CVE-2026-140008 (quadratic compile time, `>= 11.0.0, <= 11.0.6`). | Same major as the parents' range; patch upgrade. |
+| `glob` | `14.0.7` | GHSA-qxr8-q827-836c / CVE-2026-137196 (`>= 13.0.5, <= 14.0.5`). | Same major already forced since PR #146; patch upgrade. |
+
 ### Accepted risks (no upstream fix available)
 
 When a dependency has an open advisory with **no patched release anywhere in its

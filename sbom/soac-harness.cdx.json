@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
-  "serialNumber": "urn:uuid:d3731503-c337-41b0-8686-c42a002b45ed",
+  "serialNumber": "urn:uuid:c6134e85-4094-4214-95e3-55514ae32c69",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-17T11:59:15.679Z",
+    "timestamp": "2026-12-02T09:28:38.333Z",
     "lifecycles": [
       {
         "phase": "build"
@@ -15,7 +15,7 @@
       {
         "vendor": "npm",
         "name": "cli",
-        "version": "11.21.2"
+        "version": "11.21.3"
       }
     ],
     "component": {
@@ -1519,52 +1519,13 @@
       ]
     },
     {
-      "bom-ref": "@isaacs/fs-minipass@4.0.1",
-      "type": "library",
-      "name": "@isaacs/fs-minipass",
-      "version": "4.0.1",
-      "scope": "required",
-      "author": "Isaac Z. Schlueter",
-      "description": "fs read and write streams based on minipass",
-      "purl": "pkg:npm/%40isaacs/fs-minipass@4.0.1",
-      "properties": [
-        {
-          "name": "cdx:npm:package:development",
-          "value": "true"
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/@isaacs/fs-minipass/-/fs-minipass-4.0.1.tgz"
-        },
-        {
-          "type": "vcs",
-          "url": "https://github.com/npm/fs-minipass.git"
-        }
-      ],
-      "hashes": [
-        {
-          "alg": "SHA-512",
-          "content": "c209bd1219768e97aa3f7cf0ffb9a8de4447169e4c10386a01dc32d5f4c69070309e418e56c829bd084bf01e67d6a95bd358d5de7fdb23465f669e65580d64e3"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "ISC"
-          }
-        }
-      ]
-    },
-    {
-      "bom-ref": "@isaacs/nonrecursive-glob-match@1.0.3",
+      "bom-ref": "@isaacs/nonrecursive-glob-match@1.1.0",
       "type": "library",
       "name": "@isaacs/nonrecursive-glob-match",
-      "version": "1.0.3",
+      "version": "1.1.0",
       "scope": "required",
       "description": "a single-path-portion glob matcher not subject to recursive backtracking ReDoS",
-      "purl": "pkg:npm/%40isaacs/nonrecursive-glob-match@1.0.3",
+      "purl": "pkg:npm/%40isaacs/nonrecursive-glob-match@1.1.0",
       "properties": [
         {
           "name": "cdx:npm:package:development",
@@ -1574,13 +1535,13 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.0.3.tgz"
+          "url": "https://registry.npmjs.org/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.0.tgz"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "488ee4c8a1eae175c3468cf0fabf4695166489ad59905ae92d6f7caf6202d81a6bf18905184ddfbe3ce6c421b4c7bf00fbeebd1e60cdac3bd23180599871a928"
+          "content": "18f9bf0dbbe4e512e68519f15c86bb9d3a4ad31b65e04d308f432c96cb8d889d45211394fb6fbd960502fdd805ec4cb84025a17c4b20c6294c44c09d1cf7c37f"
         }
       ],
       "licenses": [
@@ -4830,13 +4791,13 @@
       ]
     },
     {
-      "bom-ref": "brace-expansion@5.0.12",
+      "bom-ref": "brace-expansion@5.1.2",
       "type": "library",
       "name": "brace-expansion",
-      "version": "5.0.12",
+      "version": "5.1.2",
       "scope": "required",
       "description": "Brace expansion as known from sh/bash",
-      "purl": "pkg:npm/brace-expansion@5.0.12",
+      "purl": "pkg:npm/brace-expansion@5.1.2",
       "properties": [
         {
           "name": "cdx:npm:package:development",
@@ -4846,7 +4807,7 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.0.12.tgz"
+          "url": "https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.1.2.tgz"
         },
         {
           "type": "vcs",
@@ -4856,7 +4817,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "628bd0debce168b308ac38cd0cc90d4b4d6d79af77aa11211b9c72f1febe47497e770dca8bee6c0a822823de368ae2d94c75a881692d830543854d3d88d12299"
+          "content": "10b858dc911eac805b8605beae1d3ff2096464068caa7d71dc102fa77c9350b4841a8ccc2bfe4f4fa59374182c76f26ac309afecc01034ec9d7d86ef2b55607f"
         }
       ],
       "licenses": [
@@ -5187,45 +5148,6 @@
         {
           "license": {
             "id": "MIT"
-          }
-        }
-      ]
-    },
-    {
-      "bom-ref": "chownr@3.0.0",
-      "type": "library",
-      "name": "chownr",
-      "version": "3.0.0",
-      "scope": "required",
-      "author": "Isaac Z. Schlueter <i@izs.me> (http://blog.izs.me/)",
-      "description": "like `chown -R`",
-      "purl": "pkg:npm/chownr@3.0.0",
-      "properties": [
-        {
-          "name": "cdx:npm:package:development",
-          "value": "true"
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/chownr/-/chownr-3.0.0.tgz"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/isaacs/chownr.git"
-        }
-      ],
-      "hashes": [
-        {
-          "alg": "SHA-512",
-          "content": "f88c7363d05939077f5ee60f466aef1158c5fe7aa3e64813e2412aed5a1fac3a0cd4cc6846311692b082dc4b4b8b9f5355ac314c09fea2b27015072ba84375fa"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "BlueOak-1.0.0"
           }
         }
       ]
@@ -5730,14 +5652,14 @@
       ]
     },
     {
-      "bom-ref": "cross-spawn@7.0.6",
+      "bom-ref": "cross-spawn@7.1.2",
       "type": "library",
       "name": "cross-spawn",
-      "version": "7.0.6",
+      "version": "7.1.2",
       "scope": "required",
       "author": "André Cruz <andre@moxy.studio>",
       "description": "Cross platform child_process#spawn and child_process#spawnSync",
-      "purl": "pkg:npm/cross-spawn@7.0.6",
+      "purl": "pkg:npm/cross-spawn@7.1.2",
       "properties": [
         {
           "name": "cdx:npm:package:development",
@@ -5747,7 +5669,7 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.0.6.tgz"
+          "url": "https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.1.2.tgz"
         },
         {
           "type": "vcs",
@@ -5761,7 +5683,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "b95d903963f69d6ceccb668ca7c69189b862f5d9731791e0879487681f4e893184c834e2249cb1d2ecb9d505ddc966ed00736e6b85c9cd429c6b73b3294777bc"
+          "content": "f013cadabfac2960bcb038a74702f0ac532ada55d3041c33618101f4b882ce77ccbab3a2e053af41f96add738b186f873dd3125697be93fb3debe02d0c43a03e"
         }
       ],
       "licenses": [
@@ -6951,14 +6873,14 @@
       ]
     },
     {
-      "bom-ref": "glob@14.0.3",
+      "bom-ref": "glob@14.0.7",
       "type": "library",
       "name": "glob",
-      "version": "14.0.3",
+      "version": "14.0.7",
       "scope": "required",
       "author": "Isaac Z. Schlueter <i@izs.me> (https://blog.izs.me/)",
       "description": "the most correct and second fastest glob implementation in JavaScript",
-      "purl": "pkg:npm/glob@14.0.3",
+      "purl": "pkg:npm/glob@14.0.7",
       "properties": [
         {
           "name": "cdx:npm:package:development",
@@ -6968,7 +6890,7 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/glob/-/glob-14.0.3.tgz"
+          "url": "https://registry.npmjs.org/glob/-/glob-14.0.7.tgz"
         },
         {
           "type": "vcs",
@@ -6978,7 +6900,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "035be32300b7aa9742b28e39230d76ee09e9eec3e1aa063c9544210eb02b22cf866e67da6953c5ba8cb2ed6c8b4fd10f642459ee3eda2ddc1485098759eb04a3"
+          "content": "a1bf0fd156f212370b1b6c9c3589b3621663eb992470de5beedb799a81a14eadeb917b6e53c301fa2d062333ed2e7487545d8390ae0cfa7411a230efb0e19527"
         }
       ],
       "licenses": [
@@ -9546,14 +9468,14 @@
       ]
     },
     {
-      "bom-ref": "minimatch@11.0.4",
+      "bom-ref": "minimatch@11.0.10",
       "type": "library",
       "name": "minimatch",
-      "version": "11.0.4",
+      "version": "11.0.10",
       "scope": "required",
       "author": "Isaac Z. Schlueter <i@izs.me> (http://blog.izs.me)",
       "description": "a glob matcher in javascript",
-      "purl": "pkg:npm/minimatch@11.0.4",
+      "purl": "pkg:npm/minimatch@11.0.10",
       "properties": [
         {
           "name": "cdx:npm:package:development",
@@ -9563,17 +9485,17 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/minimatch/-/minimatch-11.0.4.tgz"
+          "url": "https://registry.npmjs.org/minimatch/-/minimatch-11.0.10.tgz"
         },
         {
           "type": "vcs",
-          "url": "git@github.com:isaacs/minimatch"
+          "url": "git+ssh://git@github.com/isaacs/minimatch.git"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "fd4275744a154138cf34387a486954a3eb9e2cc9a81d36ace2afbcc9a011ff9b7a9cb0088810c9b68614876d086257a2c7b7a18909207336fce0f137bb31e4c6"
+          "content": "2f7fdc8e143913a95fb74542a7fda63b721cef8467bad2b2debcfb886c29ffac3584a70edbada0dab6df69c172c3a7818a0e4e748d27bb93e9b80d3f590b3d4f"
         }
       ],
       "licenses": [
@@ -9658,45 +9580,6 @@
         {
           "license": {
             "id": "BlueOak-1.0.0"
-          }
-        }
-      ]
-    },
-    {
-      "bom-ref": "minizlib@3.1.0",
-      "type": "library",
-      "name": "minizlib",
-      "version": "3.1.0",
-      "scope": "required",
-      "author": "Isaac Z. Schlueter <i@izs.me> (http://blog.izs.me/)",
-      "description": "A small fast zlib stream built on [minipass](http://npm.im/minipass) and Node.js's zlib binding.",
-      "purl": "pkg:npm/minizlib@3.1.0",
-      "properties": [
-        {
-          "name": "cdx:npm:package:development",
-          "value": "true"
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/minizlib/-/minizlib-3.1.0.tgz"
-        },
-        {
-          "type": "vcs",
-          "url": "git+https://github.com/isaacs/minizlib.git"
-        }
-      ],
-      "hashes": [
-        {
-          "alg": "SHA-512",
-          "content": "299c58a350549160f64d514baf4310a0cf2f5148a0583dcb943f376bfef906a0bee2a1341dbd55a39bf516071f68d5ef7d7cebfb912143a8a783f09a0628d397"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
           }
         }
       ]
@@ -11635,14 +11518,14 @@
       ]
     },
     {
-      "bom-ref": "tar@7.5.22",
+      "bom-ref": "tar@8.0.5",
       "type": "library",
       "name": "tar",
-      "version": "7.5.22",
+      "version": "8.0.5",
       "scope": "required",
       "author": "Isaac Z. Schlueter",
-      "description": "tar for node",
-      "purl": "pkg:npm/tar@7.5.22",
+      "description": "tar for JavaScript",
+      "purl": "pkg:npm/tar@8.0.5",
       "properties": [
         {
           "name": "cdx:npm:package:development",
@@ -11652,56 +11535,17 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/tar/-/tar-7.5.22.tgz"
+          "url": "https://registry.npmjs.org/tar/-/tar-8.0.5.tgz"
         },
         {
           "type": "vcs",
-          "url": "https://github.com/isaacs/node-tar.git"
+          "url": "git+https://github.com/isaacs/node-tar.git"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "3053bf433bed00e9896e484e6824ef6c670537d2fd6fe26e9c8b03c1a2a58d239d70b31e6b7349d64f54b33feb8dd7d25d3ab875fcdf792ed6e29e1838000778"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "BlueOak-1.0.0"
-          }
-        }
-      ]
-    },
-    {
-      "bom-ref": "yallist@5.0.0",
-      "type": "library",
-      "name": "yallist",
-      "version": "5.0.0",
-      "scope": "required",
-      "author": "Isaac Z. Schlueter <i@izs.me> (http://blog.izs.me/)",
-      "description": "Yet Another Linked List",
-      "purl": "pkg:npm/yallist@5.0.0",
-      "properties": [
-        {
-          "name": "cdx:npm:package:development",
-          "value": "true"
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/yallist/-/yallist-5.0.0.tgz"
-        },
-        {
-          "type": "vcs",
-          "url": "git+https://github.com/isaacs/yallist.git"
-        }
-      ],
-      "hashes": [
-        {
-          "alg": "SHA-512",
-          "content": "620bd44dfc2ac9ced45d532b07e4889ac5584a64d2f17fed4abb5d35930898cfa7efe413ae2457c978a6d2606b4d735eab3545d0a5868073de8b2562145acd0f"
+          "content": "898ae8487bff895b3905fcbbb97099553c9eeb8a1e72a1044cfde3bf192c0dc2657fc13786b787632853f90bbb6fe2609e2762b4b6906e4e19ba33409cf117f7"
         }
       ],
       "licenses": [
@@ -13076,13 +12920,7 @@
       ]
     },
     {
-      "ref": "@isaacs/fs-minipass@4.0.1",
-      "dependsOn": [
-        "minipass@7.1.3"
-      ]
-    },
-    {
-      "ref": "@isaacs/nonrecursive-glob-match@1.0.3",
+      "ref": "@isaacs/nonrecursive-glob-match@1.1.0",
       "dependsOn": []
     },
     {
@@ -13277,7 +13115,7 @@
         "chalk@4.1.2",
         "collect-v8-coverage@1.0.3",
         "exit-x@0.2.2",
-        "glob@14.0.3",
+        "glob@14.0.7",
         "graceful-fs@4.2.11",
         "istanbul-lib-coverage@3.2.2",
         "istanbul-lib-instrument@6.0.3",
@@ -13670,7 +13508,7 @@
       ]
     },
     {
-      "ref": "brace-expansion@5.0.12",
+      "ref": "brace-expansion@5.1.2",
       "dependsOn": [
         "balanced-match@4.0.4"
       ]
@@ -13725,10 +13563,6 @@
       "dependsOn": []
     },
     {
-      "ref": "chownr@3.0.0",
-      "dependsOn": []
-    },
-    {
       "ref": "ci-info@4.4.0",
       "dependsOn": []
     },
@@ -13752,7 +13586,7 @@
         "node-api-headers@1.9.0",
         "rc@1.2.8",
         "semver@7.8.5",
-        "tar@7.5.22",
+        "tar@8.0.5",
         "url-join@4.0.1",
         "which@6.0.1",
         "yargs@17.7.3"
@@ -13799,7 +13633,7 @@
       "dependsOn": []
     },
     {
-      "ref": "cross-spawn@7.0.6",
+      "ref": "cross-spawn@7.1.2",
       "dependsOn": [
         "path-key@3.1.1",
         "shebang-command@2.0.0",
@@ -13875,7 +13709,7 @@
     {
       "ref": "execa@5.1.1",
       "dependsOn": [
-        "cross-spawn@7.0.6",
+        "cross-spawn@7.1.2",
         "get-stream@6.0.1",
         "human-signals@2.1.0",
         "is-stream@2.0.1",
@@ -13955,9 +13789,9 @@
       "dependsOn": []
     },
     {
-      "ref": "glob@14.0.3",
+      "ref": "glob@14.0.7",
       "dependsOn": [
-        "minimatch@11.0.4",
+        "minimatch@11.0.10",
         "minipass@7.1.3",
         "path-scurry@3.0.0"
       ]
@@ -14147,7 +13981,7 @@
         "chalk@4.1.2",
         "ci-info@4.4.0",
         "deepmerge@4.3.1",
-        "glob@14.0.3",
+        "glob@14.0.7",
         "graceful-fs@4.2.11",
         "jest-circus@30.5.2",
         "jest-docblock@30.5.0",
@@ -14328,7 +14162,7 @@
         "cjs-module-lexer@2.3.0",
         "collect-v8-coverage@1.0.3",
         "es-module-lexer@2.3.2",
-        "glob@14.0.3",
+        "glob@14.0.7",
         "graceful-fs@4.2.11",
         "jest-haste-map@30.5.1",
         "jest-message-util@30.5.1",
@@ -14502,10 +14336,10 @@
       "dependsOn": []
     },
     {
-      "ref": "minimatch@11.0.4",
+      "ref": "minimatch@11.0.10",
       "dependsOn": [
-        "@isaacs/nonrecursive-glob-match@1.0.3",
-        "brace-expansion@5.0.12"
+        "@isaacs/nonrecursive-glob-match@1.1.0",
+        "brace-expansion@5.1.2"
       ]
     },
     {
@@ -14515,12 +14349,6 @@
     {
       "ref": "minipass@7.1.3",
       "dependsOn": []
-    },
-    {
-      "ref": "minizlib@3.1.0",
-      "dependsOn": [
-        "minipass@7.1.3"
-      ]
     },
     {
       "ref": "ms@2.1.3",
@@ -14783,25 +14611,15 @@
       ]
     },
     {
-      "ref": "tar@7.5.22",
-      "dependsOn": [
-        "@isaacs/fs-minipass@4.0.1",
-        "chownr@3.0.0",
-        "minipass@7.1.3",
-        "minizlib@3.1.0",
-        "yallist@5.0.0"
-      ]
-    },
-    {
-      "ref": "yallist@5.0.0",
+      "ref": "tar@8.0.5",
       "dependsOn": []
     },
     {
       "ref": "test-exclude@7.0.2",
       "dependsOn": [
         "@istanbuljs/schema@0.1.6",
-        "glob@14.0.3",
-        "minimatch@11.0.4"
+        "glob@14.0.7",
+        "minimatch@11.0.10"
       ]
     },
     {
