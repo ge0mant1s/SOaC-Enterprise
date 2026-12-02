@@ -14,6 +14,7 @@ CVE/GHSA identifier when one has been assigned.
 - Demo Flask apps (`integration/console`, `integration/editor`) no longer start with the Werkzeug debugger on; debug is opt-in via `FLASK_DEBUG=1` and the server binds to `127.0.0.1` (CodeQL `py/flask-debug`).
 - Workflows: `persist-credentials: false` on every checkout, no package-manager cache in the release and SBOM jobs, step output passed via env in release signing (zizmor: artipacked, cache-poisoning, template-injection; now 0 findings).
 - CodeQL now also analyses GitHub Actions workflows (`actions` language).
+- Validation harness (dev-only): npm overrides raised to `tar` 8.0.5 (GHSA-25mm-r35j-6hgm / CVE-2026-140252 and the rest of the 2026-12 node-tar batch), `minimatch` 11.0.10 (GHSA-cf2h-pxjq-68xw / CVE-2026-140008) and `glob` 14.0.7 (GHSA-qxr8-q827-836c / CVE-2026-137196); `cross-spawn` 7.0.6 → 7.1.2 in the lockfile (GHSA-ghv9-86vm-4v8m). SBOM regenerated.
 - `publish-results.yml` waits out grc.store's 10-minute per-target window after the last successful publish instead of failing with `429 rate_limited` when two merges land minutes apart.
 - `GOVERNANCE.md` documents the single-maintainer review policy, its compensating controls, and the accepted Scorecard `Code-Review` / `Branch-Protection` findings.
 - Added `.github/CODEOWNERS`; CI now fails if `patches/workflows/` drifts from `.github/workflows/` (re-synced `release-signing.yml` and `osps-baseline.yml` after Dependabot bumps).
