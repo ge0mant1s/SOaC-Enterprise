@@ -248,9 +248,9 @@ colorama==0.4.6 \
     --hash=sha256:08695f5cb7ed6e0531a20572697297273c47b8cae5a63ffc6d6ed5c201be6e44 \
     --hash=sha256:4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6
     # via sigma-cli
-diskcache-community==5.8.3 \
-    --hash=sha256:17fcfe01714deb554e62fcb745dcae58f80e04bec101107537208590466738b7 \
-    --hash=sha256:e84f351a7431939aebc256da243d017cb59c7bcf0aab83e4905c4dd848e48390
+diskcache-community==5.8.5 \
+    --hash=sha256:a4f603839e2f802fb49a29f7239206017b12e001eb1e26a696af4fa0290cd7df \
+    --hash=sha256:f9d771b4ab53606cd9a4111d6dd065370e6a42eb2a6c22ea22d6558b85e62f12
     # via pysigma
 distro==1.9.0 \
     --hash=sha256:2fa77c6fd8940f116ee1d6b94a2f90b13b5ea8d019b98bc8bafdcabcdd9bdbed \
@@ -978,9 +978,9 @@ ormsgpack==1.12.2 \
     --hash=sha256:f3601f19afdbea273ed70b06495e5794606a8b690a568d6c996a90d7255e51c1 \
     --hash=sha256:fcd55e5f6ba0dbce624942adf9f152062135f991a0126064889f68eb850de0dd
     # via langgraph-checkpoint
-packaging==26.3 \
-    --hash=sha256:94edc256424af38762eb31306eed28beb9f0efc50a8837492c9d6fd6004aed79 \
-    --hash=sha256:d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c
+packaging==26.4 \
+    --hash=sha256:81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2 \
+    --hash=sha256:c4b671c41ddb9bf26e543c37723610d28fb6bf7affc4da17cf048d419d2c062a
     # via
     #   langchain-core
     #   langsmith
@@ -1212,9 +1212,9 @@ pyparsing==3.3.3 \
     --hash=sha256:928ae7e20211f3b6f3915a72f06a0cfd29ab9d24279dd6346b6b1a7146397d36 \
     --hash=sha256:ece8c00a69cf01b45d0b1dedabb469c90d8caf996d4fda40f147627a122849a4
     # via pysigma
-pysigma==2.0.2 \
-    --hash=sha256:8fb128597a5d3812219d4dd17c76426bc480ea9875325c5eeeac114d6d8ebbec \
-    --hash=sha256:c8fac45d24adfa14aeebcbab95929066116b2dbcc0816498066af56dda039832
+pysigma==2.3.0 \
+    --hash=sha256:7e9e2617fb3e8519aaef46dd228e2fb7a30bfe9d05f354fdbdc8b8712c074ad2 \
+    --hash=sha256:b7235336408cbfb21300076c6fa2c67e189e81782e8aebe9ce23c2028f749879
     # via sigma-cli
 pytest==9.2.0 \
     --hash=sha256:07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588 \
@@ -1324,9 +1324,9 @@ s3transfer==0.19.2 \
     --hash=sha256:ba0309fd86be3c27dbf78cdd813c13c5e1df16e5874b99d2535ebbdfb9892993 \
     --hash=sha256:d8168eccca828cbb2cd573675333f3bddd254313a9c42494b84c76b539e8ba25
     # via boto3
-sigma-cli==4.0.1 \
-    --hash=sha256:24eb7213fc2d8d9b0577cda7188f256382beba0e9adc7de8907bafd62fd475f9 \
-    --hash=sha256:8cd43d2be4d2de81a5f65da9b1ea2cffc0d57562d08550504bdb921deadac349
+sigma-cli==4.1.0 \
+    --hash=sha256:4b655003852f43dd6dcb48f0f3cb1a714a2edeb0470921891ae2c3d640700fb2 \
+    --hash=sha256:4de9e0ac39b576984a436eae37737f7b77dae11f25cdfcbe25e58eecde5b6ff2
     # via -r requirements.in
 six==1.17.0 \
     --hash=sha256:4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274 \
@@ -1353,9 +1353,9 @@ truststore==0.10.5 \
     # via
     #   httpcore2
     #   httpx2
-types-pyyaml==6.0.12.20260906 \
-    --hash=sha256:bca893ff0d51df5c9053137d5d0e6ccd36e939a196356f1d5c16372422f5137b \
-    --hash=sha256:f59c1cc05010b833d2d72287bbaa72610106b28d42d89a907313117faba85212
+types-pyyaml==6.0.12.20261122 \
+    --hash=sha256:689fbbe883b60471166dede9dba6ac0dbdbcf0ea98062d7ec195430f5bbdb009 \
+    --hash=sha256:7fa577c893a1db255cbb02320884ffcb97b7a219fe515bec6c5f15d5d3af41ed
     # via pysigma
 typing-extensions==4.16.0 \
     --hash=sha256:481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8 \
