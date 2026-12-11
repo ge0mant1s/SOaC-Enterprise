@@ -1324,9 +1324,9 @@ s3transfer==0.19.2 \
     --hash=sha256:ba0309fd86be3c27dbf78cdd813c13c5e1df16e5874b99d2535ebbdfb9892993 \
     --hash=sha256:d8168eccca828cbb2cd573675333f3bddd254313a9c42494b84c76b539e8ba25
     # via boto3
-sigma-cli==4.1.0 \
-    --hash=sha256:4b655003852f43dd6dcb48f0f3cb1a714a2edeb0470921891ae2c3d640700fb2 \
-    --hash=sha256:4de9e0ac39b576984a436eae37737f7b77dae11f25cdfcbe25e58eecde5b6ff2
+sigma-cli==4.1.2 \
+    --hash=sha256:141d79a0814b5744e1794c350e2bb06111ff95b5e5109ab4b18e8c40a2b85bf9 \
+    --hash=sha256:65a4047ab259adeb7d8ca90388e31694521834b3dfc19ef199679c1583cab013
     # via -r requirements.in
 six==1.17.0 \
     --hash=sha256:4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274 \
