@@ -15,13 +15,15 @@ langchain>=1.5.2
 # Telemetry & SIEM Integration (The Body)
 elasticsearch-dsl>=8.18.0
 azure-monitor-query>=2.0.0
-boto3>=1.44.20
+boto3>=1.45.0
 
 # API & Web Interface (The Console)
 fastapi>=0.168.1
 uvicorn>=0.56.0
+fastapi>=0.165.2
+uvicorn>=0.57.0
 jinja2>=3.1.6
 
 # Security & Validation
-sigma-cli>=4.1.2
+sigma-cli>=4.2.0
 pytest>=9.2.0
