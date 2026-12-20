@@ -1212,9 +1212,9 @@ pyparsing==3.3.3 \
     --hash=sha256:928ae7e20211f3b6f3915a72f06a0cfd29ab9d24279dd6346b6b1a7146397d36 \
     --hash=sha256:ece8c00a69cf01b45d0b1dedabb469c90d8caf996d4fda40f147627a122849a4
     # via pysigma
-pysigma==2.3.0 \
-    --hash=sha256:7e9e2617fb3e8519aaef46dd228e2fb7a30bfe9d05f354fdbdc8b8712c074ad2 \
-    --hash=sha256:b7235336408cbfb21300076c6fa2c67e189e81782e8aebe9ce23c2028f749879
+pysigma==2.4.0 \
+    --hash=sha256:0f737f3d6852acb5c8c3dff310ed63ba239cc7cd2cfc371f941157336d94e3a7 \
+    --hash=sha256:70ba4976d8664090a2b1787edab4a41a9213d8d2d09ffa7bdc2a9212a40b636f
     # via sigma-cli
 pytest==9.2.0 \
     --hash=sha256:07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588 \
@@ -1324,9 +1324,9 @@ s3transfer==0.19.2 \
     --hash=sha256:ba0309fd86be3c27dbf78cdd813c13c5e1df16e5874b99d2535ebbdfb9892993 \
     --hash=sha256:d8168eccca828cbb2cd573675333f3bddd254313a9c42494b84c76b539e8ba25
     # via boto3
-sigma-cli==4.1.2 \
-    --hash=sha256:141d79a0814b5744e1794c350e2bb06111ff95b5e5109ab4b18e8c40a2b85bf9 \
-    --hash=sha256:65a4047ab259adeb7d8ca90388e31694521834b3dfc19ef199679c1583cab013
+sigma-cli==4.2.0 \
+    --hash=sha256:8b01ffa6c8e194d264098eb71d844cd8f99881f0e0637b0beb372eab71e959b8 \
+    --hash=sha256:da9113177c9cced45c7bc02de5d2175c9550372d249ff2e363848c1219d451f4
     # via -r requirements.in
 six==1.17.0 \
     --hash=sha256:4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274 \
