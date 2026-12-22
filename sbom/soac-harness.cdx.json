@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
-  "serialNumber": "urn:uuid:2ef76fca-5b25-43b0-a9bd-bd1841c29dbb",
+  "serialNumber": "urn:uuid:a92feaa7-f60e-4712-81ba-a37bac265eef",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-21T21:16:48.404Z",
+    "timestamp": "2026-12-22T06:25:00.383Z",
     "lifecycles": [
       {
         "phase": "build"
@@ -5348,14 +5348,14 @@
       ]
     },
     {
-      "bom-ref": "semver@7.8.5",
+      "bom-ref": "semver@7.8.6",
       "type": "library",
       "name": "semver",
-      "version": "7.8.5",
+      "version": "7.8.6",
       "scope": "required",
       "author": "GitHub Inc.",
       "description": "The semantic version parser used by npm.",
-      "purl": "pkg:npm/semver@7.8.5",
+      "purl": "pkg:npm/semver@7.8.6",
       "properties": [
         {
           "name": "cdx:npm:package:development",
@@ -5365,7 +5365,7 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/semver/-/semver-7.8.5.tgz"
+          "url": "https://registry.npmjs.org/semver/-/semver-7.8.6.tgz"
         },
         {
           "type": "vcs",
@@ -5375,7 +5375,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "63bfca0ec6fc2e3a28669c1aa86cae94ee8342592c8029dc7211c693eb19218e1206f52870c044147e54af57c8e1d57e26f974c3a723bee71a222e34a6e462a0"
+          "content": "f65a52494e0c972de6aedaeec0bb3578b2bafa0cdbcea78117044d8c88c4fbd2ee0e959d61cb6b4254377a3d489608bb8249e9b134673e82cff03a421ea1c827"
         }
       ],
       "licenses": [
@@ -10927,14 +10927,14 @@
       ]
     },
     {
-      "bom-ref": "semver@6.3.1",
+      "bom-ref": "semver@6.3.2",
       "type": "library",
       "name": "semver",
-      "version": "6.3.1",
+      "version": "6.3.2",
       "scope": "required",
       "author": "GitHub Inc.",
       "description": "The semantic version parser used by npm.",
-      "purl": "pkg:npm/semver@6.3.1",
+      "purl": "pkg:npm/semver@6.3.2",
       "properties": [
         {
           "name": "cdx:npm:package:development",
@@ -10944,17 +10944,17 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/semver/-/semver-6.3.1.tgz"
+          "url": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz"
         },
         {
           "type": "vcs",
-          "url": "https://github.com/npm/node-semver.git"
+          "url": "git+https://github.com/npm/node-semver.git"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "051ed5bc30951cefaadb10445ac9314ba0c9135a919dbec3c7352ba206fbd425a849f89c07162c88019df8a9749a6abf329ac6f7202b464cab4314cee978cccc"
+          "content": "198ac2003c29bbac95e4e02f721910dbb679c3033158010c83934d5a3c8787fe436e8145a9b75bbd8348bd9a2e429c57c9e30fa133a1d2f74f60a95fd19b3075"
         }
       ],
       "licenses": [
@@ -12684,7 +12684,7 @@
         "debug@4.4.3",
         "gensync@1.0.0-beta.2",
         "json5@2.2.3",
-        "semver@6.3.1"
+        "semver@6.3.2"
       ]
     },
     {
@@ -12711,7 +12711,7 @@
         "@babel/helper-validator-option@7.29.7",
         "browserslist@4.29.3",
         "lru-cache@5.1.1",
-        "semver@6.3.1"
+        "semver@6.3.2"
       ]
     },
     {
@@ -13585,7 +13585,7 @@
         "fs-extra@11.4.1",
         "node-api-headers@1.9.0",
         "rc@1.2.8",
-        "semver@7.8.5",
+        "semver@7.8.6",
         "tar@8.0.5",
         "url-join@4.0.1",
         "which@6.0.1",
@@ -13597,7 +13597,7 @@
       "dependsOn": []
     },
     {
-      "ref": "semver@7.8.5",
+      "ref": "semver@7.8.6",
       "dependsOn": []
     },
     {
@@ -13884,7 +13884,7 @@
         "@babel/parser@7.29.9",
         "@istanbuljs/schema@0.1.6",
         "istanbul-lib-coverage@3.2.2",
-        "semver@7.8.5"
+        "semver@7.8.6"
       ]
     },
     {
@@ -14197,7 +14197,7 @@
         "jest-message-util@30.5.1",
         "jest-util@30.5.1",
         "pretty-format@30.5.1",
-        "semver@7.8.5",
+        "semver@7.8.6",
         "synckit@0.11.13"
       ]
     },
@@ -14320,7 +14320,7 @@
     {
       "ref": "make-dir@4.0.0",
       "dependsOn": [
-        "semver@7.8.5"
+        "semver@7.8.6"
       ]
     },
     {
@@ -14527,7 +14527,7 @@
       "dependsOn": []
     },
     {
-      "ref": "semver@6.3.1",
+      "ref": "semver@6.3.2",
       "dependsOn": []
     },
     {
@@ -14642,7 +14642,7 @@
         "json5@2.2.3",
         "lodash.memoize@4.1.2",
         "make-error@1.3.6",
-        "semver@7.8.5",
+        "semver@7.8.6",
         "type-fest@4.41.0",
         "yargs-parser@21.1.1"
       ]

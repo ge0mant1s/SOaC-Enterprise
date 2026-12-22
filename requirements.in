@@ -10,7 +10,13 @@ pyyaml>=6.0.4
 # AI Reasoning (The Brain)
 openai>=3.69.1
 anthropic>=2.15.0
-langchain>=1.5.2
+langchain>=1.7.1
+# orjson (all releases <=3.13.0) is affected by GHSA-x24x-6cph-g679,
+# GHSA-8w9h-qcf8-jg86, GHSA-xx49-6mph-j9xm and GHSA-gxwc-9pfr-x84p with no
+# patched release. LangChain moved to the Trail of Bits fork `meteorjson` in
+# these versions; the floors keep orjson out of the resolved tree.
+langsmith>=0.18.2
+langgraph-sdk>=0.4.17
 
 # Telemetry & SIEM Integration (The Body)
 elasticsearch-dsl>=8.18.0
