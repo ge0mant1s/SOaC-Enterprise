@@ -10,6 +10,8 @@ CVE/GHSA identifier when one has been assigned.
 ## [Unreleased]
 
 ### Security
+- Removed `orjson` 3.13.0 from `requirements.txt` (GHSA-x24x-6cph-g679 critical, GHSA-8w9h-qcf8-jg86 and GHSA-gxwc-9pfr-x84p high, GHSA-xx49-6mph-j9xm medium; every release affected and no patched version). `langchain` 1.5.2 → 1.7.1, `langsmith` 0.15.1 → 0.18.2 and `langgraph-sdk` 0.4.7 → 0.4.17 now depend on Trail of Bits' fork `meteorjson` 3.13.0 instead (includes the buffer-reservation and allocation fixes).
+- Validation harness (dev-only): `semver` 6.3.1 → 6.3.2 and 7.8.5 → 7.8.6 in the lockfile (GHSA-rfgr-cjwv-66j6 / CVE-2026-137201, ReDoS in range parsing). SBOM regenerated.
 - `sigma-cli` 3.1.0 -> 4.0.0 (`pysigma` 1.5.1 -> 2.0.2) in `requirements.txt`. This removes `diskcache` 5.6.3 (GHSA-w8v5-vhqr-4h9v / CVE-2025-69872 / PYSEC-2026-2447, unsafe pickle deserialization, no upstream fix); `pysigma` now uses `diskcache-community` 5.8.3 with `SafeDisk`.
 - Demo Flask apps (`integration/console`, `integration/editor`) no longer start with the Werkzeug debugger on; debug is opt-in via `FLASK_DEBUG=1` and the server binds to `127.0.0.1` (CodeQL `py/flask-debug`).
 - Workflows: `persist-credentials: false` on every checkout, no package-manager cache in the release and SBOM jobs, step output passed via env in release signing (zizmor: artipacked, cache-poisoning, template-injection; now 0 findings).
