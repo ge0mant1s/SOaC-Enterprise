@@ -9,7 +9,7 @@ pyyaml>=6.0.4
 
 # AI Reasoning (The Brain)
 openai>=3.69.1
-anthropic>=2.15.0
+anthropic>=2.24.0
 langchain>=1.7.1
 # orjson (all releases <=3.13.0) is affected by GHSA-x24x-6cph-g679,
 # GHSA-8w9h-qcf8-jg86, GHSA-xx49-6mph-j9xm and GHSA-gxwc-9pfr-x84p with no
