@@ -8,6 +8,8 @@ numpy>=2.4.6
 pyyaml>=6.0.4
 
 # AI Reasoning (The Brain)
+openai>=3.74.1
+anthropic>=2.15.0
 openai>=3.69.1
 anthropic>=2.24.0
 langchain>=1.7.1
