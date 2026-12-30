@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
-  "serialNumber": "urn:uuid:a92feaa7-f60e-4712-81ba-a37bac265eef",
+  "serialNumber": "urn:uuid:b7f2a920-ff7a-4fe9-9f41-38c8a820c2fc",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-22T06:25:00.383Z",
+    "timestamp": "2026-12-30T13:17:51.012Z",
     "lifecycles": [
       {
         "phase": "build"
@@ -1519,13 +1519,13 @@
       ]
     },
     {
-      "bom-ref": "@isaacs/nonrecursive-glob-match@1.1.0",
+      "bom-ref": "@isaacs/nonrecursive-glob-match@1.1.14",
       "type": "library",
       "name": "@isaacs/nonrecursive-glob-match",
-      "version": "1.1.0",
+      "version": "1.1.14",
       "scope": "required",
       "description": "a single-path-portion glob matcher not subject to recursive backtracking ReDoS",
-      "purl": "pkg:npm/%40isaacs/nonrecursive-glob-match@1.1.0",
+      "purl": "pkg:npm/%40isaacs/nonrecursive-glob-match@1.1.14",
       "properties": [
         {
           "name": "cdx:npm:package:development",
@@ -1535,13 +1535,17 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.0.tgz"
+          "url": "https://registry.npmjs.org/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.14.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/isaacs/nonrecursive-glob-match.git"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "18f9bf0dbbe4e512e68519f15c86bb9d3a4ad31b65e04d308f432c96cb8d889d45211394fb6fbd960502fdd805ec4cb84025a17c4b20c6294c44c09d1cf7c37f"
+          "content": "7aa8f33663f0d40c8ba943a04be08f2cf098934e6f999d725d979483e32fd058366130ad3d6553f3bfcc7fd61b9a176fa78312a544287ec99ee39c3aa63fa9f5"
         }
       ],
       "licenses": [
@@ -4791,13 +4795,13 @@
       ]
     },
     {
-      "bom-ref": "brace-expansion@5.1.2",
+      "bom-ref": "brace-expansion@5.1.6",
       "type": "library",
       "name": "brace-expansion",
-      "version": "5.1.2",
+      "version": "5.1.6",
       "scope": "required",
       "description": "Brace expansion as known from sh/bash",
-      "purl": "pkg:npm/brace-expansion@5.1.2",
+      "purl": "pkg:npm/brace-expansion@5.1.6",
       "properties": [
         {
           "name": "cdx:npm:package:development",
@@ -4807,7 +4811,7 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.1.2.tgz"
+          "url": "https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.1.6.tgz"
         },
         {
           "type": "vcs",
@@ -4817,7 +4821,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "10b858dc911eac805b8605beae1d3ff2096464068caa7d71dc102fa77c9350b4841a8ccc2bfe4f4fa59374182c76f26ac309afecc01034ec9d7d86ef2b55607f"
+          "content": "e6510543e974c9cc329d191cedff429f2df63dedad981bc4d86eeab655d1f9b168dbbd23f4dd2fe69503b89403cdbcc53f05631048a3b3bd0531e027bf86ec4b"
         }
       ],
       "licenses": [
@@ -6873,14 +6877,14 @@
       ]
     },
     {
-      "bom-ref": "glob@14.0.7",
+      "bom-ref": "glob@14.0.9",
       "type": "library",
       "name": "glob",
-      "version": "14.0.7",
+      "version": "14.0.9",
       "scope": "required",
       "author": "Isaac Z. Schlueter <i@izs.me> (https://blog.izs.me/)",
       "description": "the most correct and second fastest glob implementation in JavaScript",
-      "purl": "pkg:npm/glob@14.0.7",
+      "purl": "pkg:npm/glob@14.0.9",
       "properties": [
         {
           "name": "cdx:npm:package:development",
@@ -6890,7 +6894,7 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/glob/-/glob-14.0.7.tgz"
+          "url": "https://registry.npmjs.org/glob/-/glob-14.0.9.tgz"
         },
         {
           "type": "vcs",
@@ -6900,7 +6904,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "a1bf0fd156f212370b1b6c9c3589b3621663eb992470de5beedb799a81a14eadeb917b6e53c301fa2d062333ed2e7487545d8390ae0cfa7411a230efb0e19527"
+          "content": "6ffe969e9e3861a0d612382c51db8f78eab65ffd7f66f851a523b0288e7e4290ad2ca1a90b274c5ee4037268aa14e568b133a823e83bbd7c19ae6a73f5b53d2f"
         }
       ],
       "licenses": [
@@ -9468,14 +9472,14 @@
       ]
     },
     {
-      "bom-ref": "minimatch@11.0.10",
+      "bom-ref": "minimatch@11.0.31",
       "type": "library",
       "name": "minimatch",
-      "version": "11.0.10",
+      "version": "11.0.31",
       "scope": "required",
       "author": "Isaac Z. Schlueter <i@izs.me> (http://blog.izs.me)",
       "description": "a glob matcher in javascript",
-      "purl": "pkg:npm/minimatch@11.0.10",
+      "purl": "pkg:npm/minimatch@11.0.31",
       "properties": [
         {
           "name": "cdx:npm:package:development",
@@ -9485,7 +9489,7 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/minimatch/-/minimatch-11.0.10.tgz"
+          "url": "https://registry.npmjs.org/minimatch/-/minimatch-11.0.31.tgz"
         },
         {
           "type": "vcs",
@@ -9495,7 +9499,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "2f7fdc8e143913a95fb74542a7fda63b721cef8467bad2b2debcfb886c29ffac3584a70edbada0dab6df69c172c3a7818a0e4e748d27bb93e9b80d3f590b3d4f"
+          "content": "d155501a7b5bb394457e76b0e80360041fe5d95c70c5a8784cafb28579d39294a99d088192c77e9ac1ea8998f7aa19f7893c19a455935d93df9ce402313b5c7c"
         }
       ],
       "licenses": [
@@ -11518,14 +11522,14 @@
       ]
     },
     {
-      "bom-ref": "tar@8.0.5",
+      "bom-ref": "tar@8.2.3",
       "type": "library",
       "name": "tar",
-      "version": "8.0.5",
+      "version": "8.2.3",
       "scope": "required",
       "author": "Isaac Z. Schlueter",
       "description": "tar for JavaScript",
-      "purl": "pkg:npm/tar@8.0.5",
+      "purl": "pkg:npm/tar@8.2.3",
       "properties": [
         {
           "name": "cdx:npm:package:development",
@@ -11535,7 +11539,7 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/tar/-/tar-8.0.5.tgz"
+          "url": "https://registry.npmjs.org/tar/-/tar-8.2.3.tgz"
         },
         {
           "type": "vcs",
@@ -11545,7 +11549,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "898ae8487bff895b3905fcbbb97099553c9eeb8a1e72a1044cfde3bf192c0dc2657fc13786b787632853f90bbb6fe2609e2762b4b6906e4e19ba33409cf117f7"
+          "content": "c1ef8a97d09ec16ed429f5b2b9c6c6d11693335f6902ba3257b9dbd7efe75b7f6bbf4e2b8f745ed3c20076c4800b11836d02d66f04c3b93a164f49d65491c179"
         }
       ],
       "licenses": [
@@ -12920,7 +12924,7 @@
       ]
     },
     {
-      "ref": "@isaacs/nonrecursive-glob-match@1.1.0",
+      "ref": "@isaacs/nonrecursive-glob-match@1.1.14",
       "dependsOn": []
     },
     {
@@ -13115,7 +13119,7 @@
         "chalk@4.1.2",
         "collect-v8-coverage@1.0.3",
         "exit-x@0.2.2",
-        "glob@14.0.7",
+        "glob@14.0.9",
         "graceful-fs@4.2.11",
         "istanbul-lib-coverage@3.2.2",
         "istanbul-lib-instrument@6.0.3",
@@ -13508,7 +13512,7 @@
       ]
     },
     {
-      "ref": "brace-expansion@5.1.2",
+      "ref": "brace-expansion@5.1.6",
       "dependsOn": [
         "balanced-match@4.0.4"
       ]
@@ -13586,7 +13590,7 @@
         "node-api-headers@1.9.0",
         "rc@1.2.8",
         "semver@7.8.6",
-        "tar@8.0.5",
+        "tar@8.2.3",
         "url-join@4.0.1",
         "which@6.0.1",
         "yargs@17.7.3"
@@ -13789,9 +13793,9 @@
       "dependsOn": []
     },
     {
-      "ref": "glob@14.0.7",
+      "ref": "glob@14.0.9",
       "dependsOn": [
-        "minimatch@11.0.10",
+        "minimatch@11.0.31",
         "minipass@7.1.3",
         "path-scurry@3.0.0"
       ]
@@ -13981,7 +13985,7 @@
         "chalk@4.1.2",
         "ci-info@4.4.0",
         "deepmerge@4.3.1",
-        "glob@14.0.7",
+        "glob@14.0.9",
         "graceful-fs@4.2.11",
         "jest-circus@30.5.2",
         "jest-docblock@30.5.0",
@@ -14162,7 +14166,7 @@
         "cjs-module-lexer@2.3.0",
         "collect-v8-coverage@1.0.3",
         "es-module-lexer@2.3.2",
-        "glob@14.0.7",
+        "glob@14.0.9",
         "graceful-fs@4.2.11",
         "jest-haste-map@30.5.1",
         "jest-message-util@30.5.1",
@@ -14336,10 +14340,10 @@
       "dependsOn": []
     },
     {
-      "ref": "minimatch@11.0.10",
+      "ref": "minimatch@11.0.31",
       "dependsOn": [
-        "@isaacs/nonrecursive-glob-match@1.1.0",
-        "brace-expansion@5.1.2"
+        "@isaacs/nonrecursive-glob-match@1.1.14",
+        "brace-expansion@5.1.6"
       ]
     },
     {
@@ -14611,15 +14615,15 @@
       ]
     },
     {
-      "ref": "tar@8.0.5",
+      "ref": "tar@8.2.3",
       "dependsOn": []
     },
     {
       "ref": "test-exclude@7.0.2",
       "dependsOn": [
         "@istanbuljs/schema@0.1.6",
-        "glob@14.0.7",
-        "minimatch@11.0.10"
+        "glob@14.0.9",
+        "minimatch@11.0.31"
       ]
     },
     {
