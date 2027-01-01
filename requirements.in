@@ -17,7 +17,7 @@ langchain>=1.7.1
 # GHSA-8w9h-qcf8-jg86, GHSA-xx49-6mph-j9xm and GHSA-gxwc-9pfr-x84p with no
 # patched release. LangChain moved to the Trail of Bits fork `meteorjson` in
 # these versions; the floors keep orjson out of the resolved tree.
-langsmith>=0.18.2
+langsmith>=0.18.3
 langgraph-sdk>=0.4.17
 
 # Telemetry & SIEM Integration (The Body)

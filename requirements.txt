@@ -625,9 +625,9 @@ langgraph-sdk==0.4.17 \
     # via
     #   -r requirements.in
     #   langgraph
-langsmith==0.18.2 \
-    --hash=sha256:12085357910e4380220bb053cea2fa67269d11fe37fb2bfe2e3eb7c2740b8237 \
-    --hash=sha256:ecc1bf3518153a445e76380699470c3b8a3c60a7e9908e72d638403b02ed7dfd
+langsmith==0.18.3 \
+    --hash=sha256:6f5508d2a4851191174d67e0093de283352b7320354a8542ca62e44f428fba6c \
+    --hash=sha256:fd99931696dc588e0272f9fe71d50af503b6da11ad8cb8f1b75f7a3b791149a2
     # via
     #   -r requirements.in
     #   langchain-core
